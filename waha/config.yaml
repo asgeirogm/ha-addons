@@ -1,0 +1,17 @@
+name: WAHA WhatsApp (pinned)
+version: "2026.11.1-1"
+slug: waha
+description: Upstream devlikeapro/waha (GOWS engine), pinned by digest. No host ports, no dashboard.
+url: https://github.com/asgeirogm/ha-addons
+arch:
+  - aarch64
+init: false
+startup: services
+boot: auto
+map:
+  - type: share
+    read_only: false
+options:
+  log_level: info
+schema:
+  log_level: list(error|warn|info|debug)
